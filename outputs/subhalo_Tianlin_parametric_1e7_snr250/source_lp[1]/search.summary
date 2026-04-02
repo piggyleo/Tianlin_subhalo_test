@@ -1,0 +1,8 @@
+Total Samples = 63500
+Total Accepted Samples = 63500
+Acceptance Ratio = 1.0
+Time To Run = 0:55:44.000730
+Time Per Sample (seconds) = 0.052661428823245794
+Log Likelihood Function Evaluation Time (seconds) = 0.3326694965362549
+Expected Time To Run (seconds) = 5:52:04.513030
+Speed Up Factor (e.g. due to parallelization) = 6.317137684433397

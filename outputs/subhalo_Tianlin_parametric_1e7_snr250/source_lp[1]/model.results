@@ -1,0 +1,98 @@
+Bayesian Evidence                                                               713679.89081942
+Maximum Log Likelihood                                                          713805.54389568
+Maximum Log Posterior                                                           713806.09175223
+
+model                                                                           Collection (N=12)
+    galaxies                                                                    Collection (N=12)
+        lens                                                                    Galaxy (N=7)
+            mass                                                                Isothermal (N=5)
+            shear                                                               ExternalShear (N=2)
+        source                                                                  Galaxy (N=5)
+            bulge                                                               Gaussian (N=5)
+
+Maximum Log Likelihood Model:
+
+galaxies
+    lens
+        shear
+            gamma_1                                                             -0.051
+            gamma_2                                                             0.076
+        mass
+            centre
+                centre_0                                                        -0.000
+                centre_1                                                        -0.000
+            ell_comps
+                ell_comps_0                                                     0.063
+                ell_comps_1                                                     -0.010
+            einstein_radius                                                     1.404
+    source
+        bulge
+            centre
+                centre_0                                                        -0.053
+                centre_1                                                        0.173
+            ell_comps
+                ell_comps_0                                                     -0.082
+                ell_comps_1                                                     -0.234
+            sigma                                                               0.077
+
+
+Summary (3.0 sigma limits):
+
+galaxies
+    lens
+        shear
+            gamma_1                                                             -0.0510 (-0.0510, -0.0509)
+            gamma_2                                                             0.0760 (0.0760, 0.0760)
+        mass
+            centre
+                centre_0                                                        -0.0000 (-0.0001, 0.0000)
+                centre_1                                                        -0.0001 (-0.0002, -0.0001)
+            ell_comps
+                ell_comps_0                                                     0.0630 (0.0629, 0.0631)
+                ell_comps_1                                                     -0.0098 (-0.0099, -0.0097)
+            einstein_radius                                                     1.4040 (1.4040, 1.4040)
+    source
+        bulge
+            centre
+                centre_0                                                        -0.0530 (-0.0531, -0.0530)
+                centre_1                                                        0.1731 (0.1731, 0.1731)
+            ell_comps
+                ell_comps_0                                                     -0.0824 (-0.0825, -0.0823)
+                ell_comps_1                                                     -0.2345 (-0.2346, -0.2343)
+            sigma                                                               0.0769 (0.0769, 0.0770)
+
+
+Summary (1.0 sigma limits):
+
+galaxies
+    lens
+        shear
+            gamma_1                                                             -0.0510 (-0.0510, -0.0509)
+            gamma_2                                                             0.0760 (0.0760, 0.0760)
+        mass
+            centre
+                centre_0                                                        -0.0000 (-0.0000, 0.0000)
+                centre_1                                                        -0.0001 (-0.0001, -0.0001)
+            ell_comps
+                ell_comps_0                                                     0.0630 (0.0630, 0.0630)
+                ell_comps_1                                                     -0.0098 (-0.0098, -0.0098)
+            einstein_radius                                                     1.4040 (1.4040, 1.4040)
+    source
+        bulge
+            centre
+                centre_0                                                        -0.0530 (-0.0530, -0.0530)
+                centre_1                                                        0.1731 (0.1731, 0.1731)
+            ell_comps
+                ell_comps_0                                                     -0.0824 (-0.0824, -0.0823)
+                ell_comps_1                                                     -0.2345 (-0.2345, -0.2344)
+            sigma                                                               0.0769 (0.0769, 0.0769)
+
+instances
+
+galaxies
+    lens
+        redshift
+            value                                                               0.222
+    source
+        redshift
+            value                                                               0.609

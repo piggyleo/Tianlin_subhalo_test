@@ -1,0 +1,46 @@
+Total Free Parameters = 16
+
+model                                                                           Collection (N=16)
+    galaxies                                                                    Collection (N=16)
+        lens                                                                    Galaxy (N=7)
+            mass                                                                Isothermal (N=5)
+            shear                                                               ExternalShear (N=2)
+        subhalo                                                                 Galaxy (N=4)
+            mass                                                                NFWMCRScatterLudlowSph (N=4)
+        source                                                                  Galaxy (N=5)
+            bulge                                                               Gaussian (N=5)
+
+galaxies
+    lens
+        redshift                                                                0.222
+        mass
+            centre
+                centre_0                                                        GaussianPrior [89], mean = -7.585428727776304e-05, sigma = 0.05
+                centre_1                                                        GaussianPrior [90], mean = -0.00014837428107824333, sigma = 0.05
+            ell_comps
+                ell_comps_0                                                     GaussianPrior [91], mean = 0.06301644787056378, sigma = 0.2
+                ell_comps_1                                                     GaussianPrior [92], mean = -0.009768865825646164, sigma = 0.2
+            einstein_radius                                                     GaussianPrior [93], mean = 1.4040428034384105, sigma = 0.3510107008596026
+        shear
+            gamma_1                                                             GaussianPrior [18], mean = -0.050952446404177065, sigma = 0.05
+            gamma_2                                                             GaussianPrior [19], mean = 0.0760061883168009, sigma = 0.05
+    subhalo
+        redshift                                                                0.222
+        mass
+            centre
+                centre_0                                                        GaussianPrior [117], mean = -0.45, sigma = 0.5
+                centre_1                                                        GaussianPrior [118], mean = -1.13, sigma = 0.5
+            mass_at_200                                                         LogUniformPrior [119], lower_limit = 1000000.0, upper_limit = 10000000000.0
+            scatter_sigma                                                       GaussianPrior [120], mean = 0.0, sigma = 3.0
+            redshift_object                                                     0.222
+            redshift_source                                                     0.609
+    source
+        redshift                                                                0.609
+        bulge
+            centre
+                centre_0                                                        GaussianPrior [84], mean = -0.05304966599168098, sigma = 0.05
+                centre_1                                                        GaussianPrior [85], mean = 0.1731347416921879, sigma = 0.05
+            ell_comps
+                ell_comps_0                                                     GaussianPrior [86], mean = -0.08220552940324281, sigma = 0.2
+                ell_comps_1                                                     GaussianPrior [87], mean = -0.23445573948459858, sigma = 0.2
+            sigma                                                               GaussianPrior [88], mean = 0.0769432640186188, sigma = 0.0384716320093094

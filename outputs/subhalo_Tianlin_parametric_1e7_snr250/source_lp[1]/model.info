@@ -1,0 +1,34 @@
+Total Free Parameters = 12
+
+model                                                                           Collection (N=12)
+    galaxies                                                                    Collection (N=12)
+        lens                                                                    Galaxy (N=7)
+            mass                                                                Isothermal (N=5)
+            shear                                                               ExternalShear (N=2)
+        source                                                                  Galaxy (N=5)
+            bulge                                                               Gaussian (N=5)
+
+galaxies
+    lens
+        redshift                                                                0.222
+        mass
+            centre
+                centre_0                                                        GaussianPrior [89], mean = 0.0, sigma = 0.1
+                centre_1                                                        GaussianPrior [90], mean = 0.0, sigma = 0.1
+            ell_comps
+                ell_comps_0                                                     GaussianPrior [91], mean = 0.0, sigma = 0.3
+                ell_comps_1                                                     GaussianPrior [92], mean = 0.0, sigma = 0.3
+            einstein_radius                                                     UniformPrior [93], lower_limit = 0.0, upper_limit = 8.0
+        shear
+            gamma_1                                                             UniformPrior [18], lower_limit = -0.2, upper_limit = 0.2
+            gamma_2                                                             UniformPrior [19], lower_limit = -0.2, upper_limit = 0.2
+    source
+        redshift                                                                0.609
+        bulge
+            centre
+                centre_0                                                        GaussianPrior [84], mean = 0.0, sigma = 0.3
+                centre_1                                                        GaussianPrior [85], mean = 0.0, sigma = 0.3
+            ell_comps
+                ell_comps_0                                                     GaussianPrior [86], mean = 0.0, sigma = 0.3
+                ell_comps_1                                                     GaussianPrior [87], mean = 0.0, sigma = 0.3
+            sigma                                                               UniformPrior [88], lower_limit = 0.0, upper_limit = 25.0

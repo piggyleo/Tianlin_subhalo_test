@@ -1,0 +1,1 @@
+{"redshift_lens": 0.222, "redshift_source": 0.609, "exposure_time": 4500, "background_sky_level": 0.1, "noise_seed": 666, "SIE_centre": [-0.0, -0.0], "SIE_ell_comps": [0.063, -0.0099], "SIE_einstein_radius": 1.404, "shear_g1": -0.051, "shear_g2": 0.076, "subhalo_mode": 1, "sub_c0": -0.45, "sub_c1": -1.13, "sub_m200": 

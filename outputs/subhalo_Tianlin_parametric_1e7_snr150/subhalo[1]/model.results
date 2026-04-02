@@ -1,0 +1,127 @@
+Bayesian Evidence                                                               577363.25047481
+Maximum Log Likelihood                                                          577467.32194207
+Maximum Log Posterior                                                           577472.82600115
+
+model                                                                           Collection (N=16)
+    galaxies                                                                    Collection (N=16)
+        lens                                                                    Galaxy (N=7)
+            mass                                                                Isothermal (N=5)
+            shear                                                               ExternalShear (N=2)
+        subhalo                                                                 Galaxy (N=4)
+            mass                                                                NFWMCRScatterLudlowSph (N=4)
+        source                                                                  Galaxy (N=5)
+            bulge                                                               Gaussian (N=5)
+
+Maximum Log Likelihood Model:
+
+galaxies
+    lens
+        shear
+            gamma_1                                                             -0.051
+            gamma_2                                                             0.076
+        mass
+            centre
+                centre_0                                                        -0.000
+                centre_1                                                        -0.000
+            ell_comps
+                ell_comps_0                                                     0.063
+                ell_comps_1                                                     -0.010
+            einstein_radius                                                     1.404
+    source
+        bulge
+            centre
+                centre_0                                                        -0.053
+                centre_1                                                        0.173
+            ell_comps
+                ell_comps_0                                                     -0.082
+                ell_comps_1                                                     -0.234
+            sigma                                                               0.077
+    subhalo
+        mass
+            centre
+                centre_0                                                        -0.760
+                centre_1                                                        -1.455
+            mass_at_200                                                         18301718.925
+            scatter_sigma                                                       0.212
+
+
+Summary (3.0 sigma limits):
+
+galaxies
+    lens
+        shear
+            gamma_1                                                             -0.0509 (-0.0510, -0.0508)
+            gamma_2                                                             0.0760 (0.0759, 0.0761)
+        mass
+            centre
+                centre_0                                                        -0.0001 (-0.0002, 0.0000)
+                centre_1                                                        -0.0001 (-0.0002, -0.0000)
+            ell_comps
+                ell_comps_0                                                     0.0630 (0.0628, 0.0632)
+                ell_comps_1                                                     -0.0097 (-0.0099, -0.0096)
+            einstein_radius                                                     1.4040 (1.4039, 1.4041)
+    source
+        bulge
+            centre
+                centre_0                                                        -0.0531 (-0.0532, -0.0530)
+                centre_1                                                        0.1730 (0.1729, 0.1731)
+            ell_comps
+                ell_comps_0                                                     -0.0824 (-0.0827, -0.0821)
+                ell_comps_1                                                     -0.2345 (-0.2348, -0.2341)
+            sigma                                                               0.0769 (0.0769, 0.0770)
+    subhalo
+        mass
+            centre
+                centre_0                                                        -0.7419 (-1.7430, 0.6739)
+                centre_1                                                        -1.4470 (-2.5124, 0.0904)
+            mass_at_200                                                         1.0264e+07 (1.0108e+06, 5.8864e+07)
+            scatter_sigma                                                       -0.0210 (-8.0410, 8.6854)
+
+
+Summary (1.0 sigma limits):
+
+galaxies
+    lens
+        shear
+            gamma_1                                                             -0.0509 (-0.0509, -0.0509)
+            gamma_2                                                             0.0760 (0.0760, 0.0761)
+        mass
+            centre
+                centre_0                                                        -0.0001 (-0.0001, -0.0000)
+                centre_1                                                        -0.0001 (-0.0002, -0.0001)
+            ell_comps
+                ell_comps_0                                                     0.0630 (0.0630, 0.0631)
+                ell_comps_1                                                     -0.0097 (-0.0098, -0.0097)
+            einstein_radius                                                     1.4040 (1.4040, 1.4040)
+    source
+        bulge
+            centre
+                centre_0                                                        -0.0531 (-0.0531, -0.0531)
+                centre_1                                                        0.1730 (0.1730, 0.1731)
+            ell_comps
+                ell_comps_0                                                     -0.0824 (-0.0825, -0.0823)
+                ell_comps_1                                                     -0.2345 (-0.2346, -0.2344)
+            sigma                                                               0.0769 (0.0769, 0.0769)
+    subhalo
+        mass
+            centre
+                centre_0                                                        -0.7419 (-0.9813, -0.4832)
+                centre_1                                                        -1.4470 (-1.7433, -1.1463)
+            mass_at_200                                                         1.0264e+07 (2.8082e+06, 2.3716e+07)
+            scatter_sigma                                                       -0.0210 (-2.7283, 2.8028)
+
+instances
+
+galaxies
+    lens - subhalo
+        redshift
+            value                                                               0.222
+    subhalo
+        mass
+            redshift_object
+                value                                                           0.222
+            redshift_source
+                value                                                           0.609
+    source
+        redshift
+            value                                                               0.609
